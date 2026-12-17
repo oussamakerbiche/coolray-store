@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-12-17",
+  "apps": [
+    {
+      "id": "com.coolray.voice",
+      "name": "Coolray Voice Assistant",
+      "description_ar": "مساعد صوتي عربي مخصص للسيارة، يعمل دون اتصال وعبر الإنترنت",
+      "category": "tools",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "size_mb": 285,
+      "apk_url": "https://github.com/oussamakerbiche/coolray-store/releases/download/v1.0/CoolrayVoiceAssistant-debug.apk",
+      "icon_key": "voice"
+    },
+    {
+      "id": "com.coolray.store",
+      "name": "Coolray Store",
+      "description_ar": "متجر التطبيقات الخاص بالسيارة - يحدّث نفسه تلقائيًا",
+      "category": "tools",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "size_mb": 6,
+      "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/CoolrayStore-debug.apk",
+      "icon_key": "default"
+    },
+    {
+      "id": "us.spotco.maps",
+      "name": "Maps (GMaps WV)",
+      "description_ar": "خرائط جوجل عبر واجهة ويب خفيفة بدون خدمات جوجل",
+      "category": "nav_media",
+      "version_name": "1.0",
+      "version_code": 1,
+      "size_mb": 5,
+      "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/Maps_mod.apk",
+      "icon_key": "maps"
+    },
+    {
+      "id": "org.schabi.newpipe",
+      "name": "YouTube (NewPipe)",
+      "description_ar": "تشغيل فيديوهات يوتيوب بدون إعلانات وبدون حساب جوجل",
+      "category": "nav_media",
+      "version_name": "0.27.0",
+      "version_code": 1,
+      "size_mb": 18,
+      "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/YouTube_mod.apk",
+      "icon_key": "youtube"
+    },
+    {
+      "id": "com.andrerinas.headunitrevived",
+      "name": "Android Auto (Open Headunit)",
+      "description_ar": "تشغيل أندرويد أوتو على الشاشة الأصلية للسيارة",
+      "category": "nav_media",
+      "version_name": "2.9.7",
+      "version_code": 1,
+      "size_mb": 6,
+      "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/Android_Auto_mod.apk",
+      "icon_key": "auto"
+    }
+  ]
+}
