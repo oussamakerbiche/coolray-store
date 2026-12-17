@@ -21,8 +21,8 @@
       "description_fr": "Le magasin d'applications de la voiture — se met à jour automatiquement.",
       "description_ar": "متجر التطبيقات الخاص بالسيارة - يحدّث نفسه تلقائيًا",
       "category": "tools",
-      "version_name": "1.0.0",
-      "version_code": 1,
+      "version_name": "1.1.0",
+      "version_code": 2,
       "size_mb": 6,
       "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/CoolrayStore-debug.apk",
       "icon_key": "default"
