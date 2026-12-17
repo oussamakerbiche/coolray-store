@@ -73,9 +73,9 @@
       "description_fr": "Lecteur MP3 et Coran léger hors ligne, entièrement compatible avec les commandes au volant.",
       "description_ar": "مشغل موسيقى وقرآن خفيف بدون اتصال بالإنترنت، يدعم أزرار عجلة القيادة بالكامل",
       "category": "nav_media",
-      "version_name": "6.12.1",
-      "version_code": 1,
-      "size_mb": 12,
+      "version_name": "6.7",
+      "version_code": 41000,
+      "size_mb": 11,
       "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/Musicolet.apk",
       "icon_key": "music"
     },
@@ -86,9 +86,9 @@
       "description_fr": "Gestionnaire de fichiers rapide avec transfert Wi-Fi FTP/SMB intégré pour envoyer des fichiers du téléphone vers la voiture sans câble USB.",
       "description_ar": "مدير ملفات سريع بخاصية نقل Wi-Fi عبر FTP/SMB لإرسال الملفات من الهاتف إلى السيارة بدون كابل USB",
       "category": "tools",
-      "version_name": "2.7.6",
-      "version_code": 1,
-      "size_mb": 9,
+      "version_name": "2.7.9",
+      "version_code": 279,
+      "size_mb": 19,
       "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/CXFileExplorer.apk",
       "icon_key": "files"
     },
@@ -99,9 +99,9 @@
       "description_fr": "Lit tous les formats vidéo et audio en douceur depuis une clé USB sous Android 9.",
       "description_ar": "يشغّل جميع صيغ الفيديو والصوت بسلاسة من أجهزة USB على نظام أندرويد 9",
       "category": "nav_media",
-      "version_name": "3.5.4",
-      "version_code": 1,
-      "size_mb": 45,
+      "version_name": "3.7.2",
+      "version_code": 13070206,
+      "size_mb": 47,
       "apk_url": "https://github.com/oussamakerbiche/coolray-store/releases/download/v1.0/VLC.apk",
       "icon_key": "default"
     }
