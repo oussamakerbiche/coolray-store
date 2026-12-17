@@ -4,6 +4,8 @@
     {
       "id": "com.coolray.voice",
       "name": "Coolray Voice Assistant",
+      "description_en": "Arabic voice assistant for your car — works online and offline.",
+      "description_fr": "Assistant vocal arabe pour votre voiture — fonctionne en ligne et hors ligne.",
       "description_ar": "مساعد صوتي عربي مخصص للسيارة، يعمل دون اتصال وعبر الإنترنت",
       "category": "tools",
       "version_name": "1.0.0",
@@ -15,6 +17,8 @@
     {
       "id": "com.coolray.store",
       "name": "Coolray Store",
+      "description_en": "The car's own app store — updates itself automatically.",
+      "description_fr": "Le magasin d'applications de la voiture — se met à jour automatiquement.",
       "description_ar": "متجر التطبيقات الخاص بالسيارة - يحدّث نفسه تلقائيًا",
       "category": "tools",
       "version_name": "1.0.0",
@@ -25,7 +29,9 @@
     },
     {
       "id": "us.spotco.maps",
-      "name": "Maps",
+      "name": "Maps (GMaps WV)",
+      "description_en": "Google Maps through a lightweight web view, no Google services needed.",
+      "description_fr": "Google Maps via une vue web légère, sans services Google.",
       "description_ar": "خرائط جوجل عبر واجهة ويب خفيفة بدون خدمات جوجل",
       "category": "nav_media",
       "version_name": "1.0",
@@ -36,7 +42,9 @@
     },
     {
       "id": "org.schabi.newpipe",
-      "name": "YouTube",
+      "name": "YouTube (NewPipe)",
+      "description_en": "Watch YouTube videos with no ads and no Google account required.",
+      "description_fr": "Regardez des vidéos YouTube sans publicité et sans compte Google.",
       "description_ar": "تشغيل فيديوهات يوتيوب بدون إعلانات وبدون حساب جوجل",
       "category": "nav_media",
       "version_name": "0.27.0",
@@ -47,7 +55,9 @@
     },
     {
       "id": "com.andrerinas.headunitrevived",
-      "name": "Android Auto",
+      "name": "Android Auto (Open Headunit)",
+      "description_en": "Run Android Auto on your car's original screen.",
+      "description_fr": "Utilisez Android Auto directement sur l'écran d'origine de la voiture.",
       "description_ar": "تشغيل أندرويد أوتو على الشاشة الأصلية للسيارة",
       "category": "nav_media",
       "version_name": "2.9.7",
@@ -55,6 +65,45 @@
       "size_mb": 6,
       "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/Android_Auto_mod.apk",
       "icon_key": "auto"
+    },
+    {
+      "id": "in.krosbits.musicolet",
+      "name": "Musicolet",
+      "description_en": "Lightweight offline MP3 & Quran player with full steering-wheel button support.",
+      "description_fr": "Lecteur MP3 et Coran léger hors ligne, entièrement compatible avec les commandes au volant.",
+      "description_ar": "مشغل موسيقى وقرآن خفيف بدون اتصال بالإنترنت، يدعم أزرار عجلة القيادة بالكامل",
+      "category": "nav_media",
+      "version_name": "6.12.1",
+      "version_code": 1,
+      "size_mb": 12,
+      "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/Musicolet.apk",
+      "icon_key": "music"
+    },
+    {
+      "id": "com.cxinventor.file.explorer",
+      "name": "CX File Explorer",
+      "description_en": "Fast file manager with built-in Wi-Fi FTP/SMB transfer to send files from your phone to the car without a USB cable.",
+      "description_fr": "Gestionnaire de fichiers rapide avec transfert Wi-Fi FTP/SMB intégré pour envoyer des fichiers du téléphone vers la voiture sans câble USB.",
+      "description_ar": "مدير ملفات سريع بخاصية نقل Wi-Fi عبر FTP/SMB لإرسال الملفات من الهاتف إلى السيارة بدون كابل USB",
+      "category": "tools",
+      "version_name": "2.7.6",
+      "version_code": 1,
+      "size_mb": 9,
+      "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/CXFileExplorer.apk",
+      "icon_key": "files"
+    },
+    {
+      "id": "org.videolan.vlc",
+      "name": "VLC Media Player",
+      "description_en": "Plays any video or audio format smoothly from USB flash drives on Android 9.",
+      "description_fr": "Lit tous les formats vidéo et audio en douceur depuis une clé USB sous Android 9.",
+      "description_ar": "يشغّل جميع صيغ الفيديو والصوت بسلاسة من أجهزة USB على نظام أندرويد 9",
+      "category": "nav_media",
+      "version_name": "3.5.4",
+      "version_code": 1,
+      "size_mb": 45,
+      "apk_url": "https://github.com/oussamakerbiche/coolray-store/releases/download/v1.0/VLC.apk",
+      "icon_key": "default"
     }
   ]
 }
