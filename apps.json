@@ -25,7 +25,7 @@
     },
     {
       "id": "us.spotco.maps",
-      "name": "Maps (GMaps WV)",
+      "name": "Maps",
       "description_ar": "خرائط جوجل عبر واجهة ويب خفيفة بدون خدمات جوجل",
       "category": "nav_media",
       "version_name": "1.0",
@@ -36,7 +36,7 @@
     },
     {
       "id": "org.schabi.newpipe",
-      "name": "YouTube (NewPipe)",
+      "name": "YouTube",
       "description_ar": "تشغيل فيديوهات يوتيوب بدون إعلانات وبدون حساب جوجل",
       "category": "nav_media",
       "version_name": "0.27.0",
@@ -47,7 +47,7 @@
     },
     {
       "id": "com.andrerinas.headunitrevived",
-      "name": "Android Auto (Open Headunit)",
+      "name": "Android Auto",
       "description_ar": "تشغيل أندرويد أوتو على الشاشة الأصلية للسيارة",
       "category": "nav_media",
       "version_name": "2.9.7",
