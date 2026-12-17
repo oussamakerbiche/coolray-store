@@ -29,7 +29,7 @@
     },
     {
       "id": "us.spotco.maps",
-      "name": "Maps (GMaps WV)",
+      "name": "Maps",
       "description_en": "Google Maps through a lightweight web view, no Google services needed.",
       "description_fr": "Google Maps via une vue web légère, sans services Google.",
       "description_ar": "خرائط جوجل عبر واجهة ويب خفيفة بدون خدمات جوجل",
@@ -42,7 +42,7 @@
     },
     {
       "id": "org.schabi.newpipe",
-      "name": "YouTube (NewPipe)",
+      "name": "YouTube",
       "description_en": "Watch YouTube videos with no ads and no Google account required.",
       "description_fr": "Regardez des vidéos YouTube sans publicité et sans compte Google.",
       "description_ar": "تشغيل فيديوهات يوتيوب بدون إعلانات وبدون حساب جوجل",
@@ -55,7 +55,7 @@
     },
     {
       "id": "com.andrerinas.headunitrevived",
-      "name": "Android Auto (Open Headunit)",
+      "name": "Android Auto",
       "description_en": "Run Android Auto on your car's original screen.",
       "description_fr": "Utilisez Android Auto directement sur l'écran d'origine de la voiture.",
       "description_ar": "تشغيل أندرويد أوتو على الشاشة الأصلية للسيارة",
@@ -81,7 +81,7 @@
     },
     {
       "id": "com.cxinventor.file.explorer",
-      "name": "CX File Explorer",
+      "name": "File Explorer",
       "description_en": "Fast file manager with built-in Wi-Fi FTP/SMB transfer to send files from your phone to the car without a USB cable.",
       "description_fr": "Gestionnaire de fichiers rapide avec transfert Wi-Fi FTP/SMB intégré pour envoyer des fichiers du téléphone vers la voiture sans câble USB.",
       "description_ar": "مدير ملفات سريع بخاصية نقل Wi-Fi عبر FTP/SMB لإرسال الملفات من الهاتف إلى السيارة بدون كابل USB",
