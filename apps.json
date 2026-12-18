@@ -8,8 +8,8 @@
       "description_fr": "Assistant vocal arabe pour votre voiture — fonctionne en ligne et hors ligne.",
       "description_ar": "مساعد صوتي عربي مخصص للسيارة، يعمل دون اتصال وعبر الإنترنت",
       "category": "tools",
-      "version_name": "1.0.0",
-      "version_code": 1,
+      "version_name": "1.1.0",
+      "version_code": 2,
       "size_mb": 285,
       "apk_url": "https://github.com/oussamakerbiche/coolray-store/releases/download/v1.0/CoolrayVoiceAssistant-debug.apk",
       "icon_key": "voice"
@@ -21,8 +21,8 @@
       "description_fr": "Le magasin d'applications de la voiture — se met à jour automatiquement.",
       "description_ar": "متجر التطبيقات الخاص بالسيارة - يحدّث نفسه تلقائيًا",
       "category": "tools",
-      "version_name": "1.1.0",
-      "version_code": 2,
+      "version_name": "1.2.0",
+      "version_code": 3,
       "size_mb": 6,
       "apk_url": "https://raw.githubusercontent.com/oussamakerbiche/coolray-store/main/CoolrayStore-debug.apk",
       "icon_key": "default"
